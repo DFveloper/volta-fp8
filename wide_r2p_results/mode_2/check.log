@@ -1,0 +1,66 @@
+GPU: Tesla V100-SXM2-16GB
+FP8 fused CUTLASS / FP32 accumulation
+Global input: 4096 bytes
+M=128 N=128 K=16
+CTA=128x128x32 Warp=64x64x32
+CUTLASS : 0.011162 ms | 0.047 TFLOPS
+cuBLAS  : 0.006451 ms | 0.081 TFLOPS
+CUTLASS/cuBLAS: 0.5780x
+Max abs error: 0
+Normalized error: 0
+Correctness: PASS
+GPU: Tesla V100-SXM2-16GB
+FP8 fused CUTLASS / FP32 accumulation
+Global input: 8192 bytes
+M=128 N=128 K=32
+CTA=128x128x32 Warp=64x64x32
+CUTLASS : 0.011162 ms | 0.094 TFLOPS
+cuBLAS  : 0.008192 ms | 0.128 TFLOPS
+CUTLASS/cuBLAS: 0.7339x
+Max abs error: 0
+Normalized error: 0
+Correctness: PASS
+GPU: Tesla V100-SXM2-16GB
+FP8 fused CUTLASS / FP32 accumulation
+Global input: 16384 bytes
+M=128 N=128 K=64
+CTA=128x128x32 Warp=64x64x32
+CUTLASS : 0.012288 ms | 0.171 TFLOPS
+cuBLAS  : 0.009011 ms | 0.233 TFLOPS
+CUTLASS/cuBLAS: 0.7333x
+Max abs error: 0
+Normalized error: 0
+Correctness: PASS
+GPU: Tesla V100-SXM2-16GB
+FP8 fused CUTLASS / FP32 accumulation
+Global input: 32000 bytes
+M=136 N=264 K=80
+CTA=128x128x32 Warp=64x64x32
+CUTLASS : 0.014950 ms | 0.384 TFLOPS
+cuBLAS  : 0.008090 ms | 0.710 TFLOPS
+CUTLASS/cuBLAS: 0.5411x
+Max abs error: 0
+Normalized error: 0
+Correctness: PASS
+GPU: Tesla V100-SXM2-16GB
+FP8 fused CUTLASS / FP32 accumulation
+Global input: 61440 bytes
+M=256 N=384 K=96
+CTA=128x128x32 Warp=64x64x32
+CUTLASS : 0.014541 ms | 1.298 TFLOPS
+cuBLAS  : 0.008496 ms | 2.222 TFLOPS
+CUTLASS/cuBLAS: 0.5843x
+Max abs error: 0
+Normalized error: 0
+Correctness: PASS
+GPU: Tesla V100-SXM2-16GB
+FP8 fused CUTLASS / FP32 accumulation
+Global input: 57344 bytes
+M=256 N=256 K=112
+CTA=128x128x32 Warp=64x64x32
+CUTLASS : 0.015974 ms | 0.919 TFLOPS
+cuBLAS  : 0.008294 ms | 1.770 TFLOPS
+CUTLASS/cuBLAS: 0.5192x
+Max abs error: 0
+Normalized error: 0
+Correctness: PASS

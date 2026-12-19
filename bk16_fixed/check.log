@@ -1,0 +1,77 @@
+GPU: Tesla V100-SXM2-16GB
+FP8 fused CUTLASS / FP32 accumulation
+Global input: 4096 bytes
+M=128 N=128 K=16
+CTA=128x128x16 Warp=64x64x16
+CUTLASS : 0.010240 ms | 0.051 TFLOPS
+cuBLAS  : 0.007168 ms | 0.073 TFLOPS
+CUTLASS/cuBLAS: 0.7000x
+Max abs error: 0
+Normalized error: 0
+Correctness: PASS
+GPU: Tesla V100-SXM2-16GB
+FP8 fused CUTLASS / FP32 accumulation
+Global input: 8192 bytes
+M=128 N=128 K=32
+CTA=128x128x16 Warp=64x64x16
+CUTLASS : 0.011264 ms | 0.093 TFLOPS
+cuBLAS  : 0.008192 ms | 0.128 TFLOPS
+CUTLASS/cuBLAS: 0.7273x
+Max abs error: 0
+Normalized error: 0
+Correctness: PASS
+GPU: Tesla V100-SXM2-16GB
+FP8 fused CUTLASS / FP32 accumulation
+Global input: 12288 bytes
+M=128 N=128 K=48
+CTA=128x128x16 Warp=64x64x16
+CUTLASS : 0.011674 ms | 0.135 TFLOPS
+cuBLAS  : 0.008397 ms | 0.187 TFLOPS
+CUTLASS/cuBLAS: 0.7193x
+Max abs error: 0
+Normalized error: 0
+Correctness: PASS
+GPU: Tesla V100-SXM2-16GB
+FP8 fused CUTLASS / FP32 accumulation
+Global input: 16384 bytes
+M=128 N=128 K=64
+CTA=128x128x16 Warp=64x64x16
+CUTLASS : 0.012294 ms | 0.171 TFLOPS
+cuBLAS  : 0.008602 ms | 0.244 TFLOPS
+CUTLASS/cuBLAS: 0.6996x
+Max abs error: 0
+Normalized error: 0
+Correctness: PASS
+GPU: Tesla V100-SXM2-16GB
+FP8 fused CUTLASS / FP32 accumulation
+Global input: 20480 bytes
+M=128 N=128 K=80
+CTA=128x128x16 Warp=64x64x16
+CUTLASS : 0.012902 ms | 0.203 TFLOPS
+cuBLAS  : 0.008192 ms | 0.320 TFLOPS
+CUTLASS/cuBLAS: 0.6349x
+Max abs error: 0
+Normalized error: 0
+Correctness: PASS
+GPU: Tesla V100-SXM2-16GB
+FP8 fused CUTLASS / FP32 accumulation
+Global input: 28800 bytes
+M=136 N=264 K=72
+CTA=128x128x16 Warp=64x64x16
+CUTLASS : 0.014131 ms | 0.366 TFLOPS
+cuBLAS  : 0.009421 ms | 0.549 TFLOPS
+CUTLASS/cuBLAS: 0.6667x
+Max abs error: 0
+Normalized error: 0
+Correctness: PASS
+GPU: Tesla V100-SXM2-16GB
+FP8 fused CUTLASS / FP32 accumulation
+Global input: 61440 bytes
+M=256 N=384 K=96
+CTA=128x128x16 Warp=64x64x16
+CUTLASS : 0.014336 ms | 1.317 TFLOPS
+cuBLAS  : 0.009626 ms | 1.961 TFLOPS
+CUTLASS/cuBLAS: 0.6714x
+Max abs error: 0
+Normalized error: 0
+Correctness: PASS

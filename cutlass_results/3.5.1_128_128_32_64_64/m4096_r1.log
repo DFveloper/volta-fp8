@@ -1,0 +1,9 @@
+GPU: Tesla V100-SXM2-16GB
+M=4096 N=4096 K=4096
+CTA=128x128x32 Warp=64x64x32
+CUTLASS : 2.650409 ms | 51.856 TFLOPS
+cuBLAS  : 2.573589 ms | 53.404 TFLOPS
+CUTLASS/cuBLAS: 0.9710x
+Max abs error: 0
+Normalized error: 0
+Correctness: PASS

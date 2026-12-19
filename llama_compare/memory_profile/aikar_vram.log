@@ -1,0 +1,9 @@
+Backend: CUDA0
+VRAM backend_initialized  used=311.188 MiB free=15832.938 MiB
+VRAM tensors_allocated    used=393.188 MiB free=15750.938 MiB
+Reference: -126.750000 | CUDA: -126.750000
+VRAM after_warmup         used=457.188 MiB free=15686.938 MiB
+llama.cpp FP8 MUL_MAT
+M=2048 N=4096 K=4096
+llama.cpp : 1.498387 ms | 45.862 TFLOPS
+Correctness: PASS (sample)

@@ -1,0 +1,9 @@
+bench_cublas.cu(145): warning #940-D: missing return statement at end of non-void function "previous_cublas_main"
+  }
+  ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+
+Compilation terminated.
+nvcc error   : 'cudafe++' died due to signal 2 

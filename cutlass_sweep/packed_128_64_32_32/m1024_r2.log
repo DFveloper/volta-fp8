@@ -1,0 +1,11 @@
+GPU: Tesla V100-SXM2-16GB
+FP8 fused CUTLASS / FP32 accumulation
+Global input: 20971520 bytes
+M=1024 N=4096 K=4096
+CTA=128x64x32 Warp=32x32x32
+CUTLASS : 0.935595 ms | 36.725 TFLOPS
+cuBLAS  : 0.607130 ms | 56.594 TFLOPS
+CUTLASS/cuBLAS: 0.6489x
+Max abs error: 0
+Normalized error: 0
+Correctness: PASS

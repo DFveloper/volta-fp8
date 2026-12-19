@@ -1,0 +1,22 @@
+==WARNING== Note: Running with unmodified GPU clocks. If not controlled otherwise, profiling results may be inconsistent.
+==PROF== Connected to process 3342422 (/home/user/volta-fp8/bench_original)
+==PROF== Profiling "_Z4gemmILi0EEvPKjS1_PK5uint2S4_Pfiii": 0%....50%....100% - 4 passes
+GPU: Tesla V100-SXM2-16GB SM70
+STAGE_A=0 STAGE_B=0 PACK8=1 KU=4
+FP8 resident CTA: 7
+FP16 resident CTA: 6
+GPU unpack: PASS (65536 pairs/register)
+GPU HMMA: PASS (64516 finite pairs)
+GEMM correctness: PASS
+Max abs delta: 0
+Max normalized error: 6.27857e-07
+M=1024 N=4096 K=4096
+CTA: 64x64x32, Warp: 16x64, Threads: 128
+FP8 SMEM : 4.00 KiB
+FP16 SMEM: 8.00 KiB
+Fused FP8     : 34.899761 ms | 0.985 TFLOPS
+Embedded FP16 : 1.398170 ms | 24.575 TFLOPS
+Actual FP16   : 1.396531 ms | 24.604 TFLOPS
+FP8/FP16 throughput: 0.0400x
+==PROF== Disconnected from process 3342422
+==PROF== Report: /home/user/volta-fp8/pipe_profiles/original_mode0.ncu-rep

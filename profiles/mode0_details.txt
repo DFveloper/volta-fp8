@@ -1,0 +1,78 @@
+[3338804] bench@127.0.0.1
+  void gemm<(int)0>(const unsigned int *, const unsigned int *, const uint2 *, const uint2 *, float *, int, int, int) (64, 16, 1)x(128, 1, 1), Context 1, Stream 7, Device 0, CC 7.0
+    Warning: Data collection happened without fixed GPU frequencies. Profiling results may be inconsistent.
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ------------- ------------
+    Metric Name               Metric Unit Metric Value
+    ----------------------- ------------- ------------
+    DRAM Frequency          cycle/usecond       995.28
+    SM Frequency            cycle/usecond       996.43
+    Elapsed Cycles                  cycle    1,207,206
+    Memory Throughput                   %        36.96
+    DRAM Throughput                     %         5.69
+    Duration                      msecond         1.21
+    L1/TEX Cache Throughput             %        40.00
+    L2 Cache Throughput                 %        25.28
+    SM Active Cycles                cycle 1,118,363.23
+    Compute (SM) Throughput             %        62.37
+    ----------------------- ------------- ------------
+
+    OPT   Compute is more heavily utilized than Memory: Look at the Compute Workload Analysis section to see what the   
+          compute pipelines are spending their time doing. Also, consider whether any computation is redundant and      
+          could be reduced or moved to look-up tables.                                                                  
+
+    Section: Memory Workload Analysis
+    ----------------- ------------ ------------
+    Metric Name        Metric Unit Metric Value
+    ----------------- ------------ ------------
+    Memory Throughput Gbyte/second        55.44
+    Mem Busy                     %        36.96
+    Max Bandwidth                %        21.99
+    L1/TEX Hit Rate              %        11.38
+    L2 Hit Rate                  %        93.22
+    Mem Pipes Busy               %        14.76
+    ----------------- ------------ ------------
+
+    Section: Scheduler Statistics
+    ---------------------------- ----------- ------------
+    Metric Name                  Metric Unit Metric Value
+    ---------------------------- ----------- ------------
+    One or More Eligible                   %        67.43
+    Issued Warp Per Scheduler                        0.67
+    No Eligible                            %        32.57
+    Active Warps Per Scheduler          warp         6.35
+    Eligible Warps Per Scheduler        warp         2.00
+    ---------------------------- ----------- ------------
+
+    Section: Warp State Statistics
+    ---------------------------------------- ----------- ------------
+    Metric Name                              Metric Unit Metric Value
+    ---------------------------------------- ----------- ------------
+    Warp Cycles Per Issued Instruction             cycle         9.42
+    Warp Cycles Per Executed Instruction           cycle         9.42
+    Avg. Active Threads Per Warp                                   32
+    Avg. Not Predicated Off Threads Per Warp                    31.10
+    ---------------------------------------- ----------- ------------
+
+    WRN   The optional metric smsp__pcsamp_sample_count could not be found. Collecting it as an additional metric could 
+          enable the rule to provide more guidance.                                                                     
+
+    Section: Occupancy
+    ------------------------------- ----------- ------------
+    Metric Name                     Metric Unit Metric Value
+    ------------------------------- ----------- ------------
+    Block Limit SM                        block           32
+    Block Limit Registers                 block            7
+    Block Limit Shared Mem                block            8
+    Block Limit Warps                     block           16
+    Theoretical Active Warps per SM        warp           28
+    Theoretical Occupancy                     %        43.75
+    Achieved Occupancy                        %        39.79
+    Achieved Active Warps Per SM           warp        25.46
+    ------------------------------- ----------- ------------
+
+    OPT   Est. Local Speedup: 56.25%                                                                                    
+          The 7.00 theoretical warps per scheduler this kernel can issue according to its occupancy are below the       
+          hardware maximum of 16. This kernel's theoretical occupancy (43.8%) is limited by the number of required      
+          registers.                                                                                                    
+

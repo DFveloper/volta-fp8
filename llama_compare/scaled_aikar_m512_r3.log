@@ -1,0 +1,6 @@
+Backend: CUDA0
+Reference: -126.750000 | CUDA: -126.750000
+llama.cpp FP8 MUL_MAT
+M=512 N=4096 K=4096
+llama.cpp : 0.470104 ms | 36.545 TFLOPS
+Correctness: PASS (sample)

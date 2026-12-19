@@ -1,0 +1,17 @@
+GPU: Tesla V100-SXM2-16GB SM70
+STAGE_A=0 STAGE_B=0 PACK8=1 KU=4
+FP8 resident CTA: 6
+FP16 resident CTA: 5
+GPU unpack: PASS (65536 pairs/register)
+GPU HMMA: PASS (64516 finite pairs)
+GEMM correctness: PASS
+Max abs delta: 0
+Max normalized error: 5.81741e-07
+M=4096 N=4096 K=4096
+CTA: 64x64x32, Warp: 16x64, Threads: 128
+FP8 SMEM : 4.00 KiB
+FP16 SMEM: 8.00 KiB
+Fused FP8     : 4.848691 ms | 28.346 TFLOPS
+Embedded FP16 : 4.937438 ms | 27.836 TFLOPS
+Actual FP16   : 4.926703 ms | 27.897 TFLOPS
+FP8/FP16 throughput: 1.0161x

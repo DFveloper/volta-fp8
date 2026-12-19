@@ -1,0 +1,21 @@
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_Z4gemmILi1EEvPKjS1_PK5uint2S4_Pfiii' for 'sm_70'
+ptxas info    : Function properties for _Z4gemmILi1EEvPKjS1_PK5uint2S4_Pfiii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 88 registers, 6144 bytes smem, 404 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z4gemmILi2EEvPKjS1_PK5uint2S4_Pfiii' for 'sm_70'
+ptxas info    : Function properties for _Z4gemmILi2EEvPKjS1_PK5uint2S4_Pfiii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 88 registers, 6144 bytes smem, 404 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z4gemmILi0EEvPKjS1_PK5uint2S4_Pfiii' for 'sm_70'
+ptxas info    : Function properties for _Z4gemmILi0EEvPKjS1_PK5uint2S4_Pfiii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 88 registers, 6144 bytes smem, 404 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z10verify_mmaPf' for 'sm_70'
+ptxas info    : Function properties for _Z10verify_mmaPf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 22 registers, 360 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z13verify_unpackP5uint2' for 'sm_70'
+ptxas info    : Function properties for _Z13verify_unpackP5uint2
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 10 registers, 360 bytes cmem[0]
